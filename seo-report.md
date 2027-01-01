@@ -1,6 +1,6 @@
 # Kopersay Technologies SEO Audit
 
-Generated: 2027-01-01 12:43 UTC
+Generated: 2027-01-01 20:33 UTC
 
 | Page | Title | Description | Canonical | H1 | Images with ALT | Issues |
 |---|---:|---:|---:|---:|---:|---|
